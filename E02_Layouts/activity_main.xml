@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Outer ScrollView lets the user scroll through all layout demos -->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp">
+ 
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+ 
+        <!-- ===== 1. LinearLayout (Vertical) ===== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. LinearLayout (Vertical)"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:background="#1F4E79"
+            android:textColor="#FFFFFF"
+            android:padding="8dp" />
+ 
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:background="#EBF5FB">
+ 
+            <Button android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Button 1" android:layout_marginBottom="4dp"/>
+            <Button android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Button 2" android:layout_marginBottom="4dp"/>
+            <Button android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Button 3" />
+        </LinearLayout>
+ 
+        <!-- ===== 2. LinearLayout (Horizontal) ===== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. LinearLayout (Horizontal)"
+            android:textStyle="bold" android:textSize="16sp"
+            android:background="#1F4E79" android:textColor="#FFFFFF"
+            android:padding="8dp" android:layout_marginTop="8dp"/>
+ 
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="8dp" android:background="#EBF5FB">
+ 
+            <Button android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="A" android:layout_marginEnd="4dp"/>
+            <Button android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="B" android:layout_marginEnd="4dp"/>
+            <Button android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="C" />
+        </LinearLayout>
+ 
+        <!-- ===== 3. RelativeLayout ===== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. RelativeLayout"
+            android:textStyle="bold" android:textSize="16sp"
+            android:background="#1F4E79" android:textColor="#FFFFFF"
+            android:padding="8dp" android:layout_marginTop="8dp"/>
+ 
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:padding="8dp" android:background="#EBF5FB">
+ 
+            <Button android:id="@+id/btnLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Login"
+                android:layout_alignParentStart="true" />
+ 
+            <Button android:id="@+id/btnCancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cancel"
+                android:layout_toEndOf="@id/btnLogin"
+                android:layout_marginStart="8dp" />
+ 
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Register"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+ 
+        <!-- ===== 4. TableLayout ===== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. TableLayout"
+            android:textStyle="bold" android:textSize="16sp"
+            android:background="#1F4E79" android:textColor="#FFFFFF"
+            android:padding="8dp" android:layout_marginTop="8dp"/>
+ 
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="1"
+            android:padding="8dp" android:background="#EBF5FB">
+ 
+            <TableRow android:padding="4dp">
+                <TextView android:text="Name:" android:padding="4dp" android:textStyle="bold"/>
+                <EditText android:hint="Enter name" android:padding="4dp"/>
+            </TableRow>
+            <TableRow android:padding="4dp">
+                <TextView android:text="Email:" android:padding="4dp" android:textStyle="bold"/>
+                <EditText android:hint="Enter email" android:padding="4dp"/>
+            </TableRow>
+            <TableRow android:padding="4dp">
+                <TextView android:text="Phone:" android:padding="4dp" android:textStyle="bold"/>
+                <EditText android:hint="Enter phone" android:padding="4dp"/>
+            </TableRow>
+        </TableLayout>
+ 
+        <!-- ===== 5. FrameLayout ===== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. FrameLayout (Overlapping Views)"
+            android:textStyle="bold" android:textSize="16sp"
+            android:background="#1F4E79" android:textColor="#FFFFFF"
+            android:padding="8dp" android:layout_marginTop="8dp"/>
+ 
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:background="#D5E8D4">
+ 
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Background Layer"
+                android:textSize="20sp"
+                android:layout_gravity="center" />
+ 
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Overlay Text"
+                android:textColor="#C0392B"
+                android:textStyle="bold"
+                android:layout_gravity="bottom|end"
+                android:padding="8dp" />
+        </FrameLayout>
+ 
+        <!-- ===== 6. ListView ===== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="6. ListView"
+            android:textStyle="bold" android:textSize="16sp"
+            android:background="#1F4E79" android:textColor="#FFFFFF"
+            android:padding="8dp" android:layout_marginTop="8dp"/>
+ 
+        <ListView
+            android:id="@+id/listView"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="#EBF5FB" />
+ 
+        <!-- ===== 7. GridView ===== -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="7. GridView (2 Columns)"
+            android:textStyle="bold" android:textSize="16sp"
+            android:background="#1F4E79" android:textColor="#FFFFFF"
+            android:padding="8dp" android:layout_marginTop="8dp"/>
+ 
+        <GridView
+            android:id="@+id/gridView"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:numColumns="2"
+            android:columnWidth="150dp"
+            android:horizontalSpacing="4dp"
+            android:verticalSpacing="4dp"
+            android:background="#EBF5FB" />
+ 
+    </LinearLayout>
+</ScrollView>

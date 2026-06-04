@@ -1,0 +1,20 @@
+// After designing the UI, verify these connections exist:
+// Open ViewController.swift → right-click the class name → 'Show in Assistant Editor'
+// OR click the circle next to each @IBOutlet — it should be filled (●)
+ 
+// Outlets that must be connected:
+// ● datePicker        → UIDatePicker on canvas
+// ● dateLabel         → UILabel below DatePicker
+// ● itemPicker        → UIPickerView on canvas
+// ● selectedItemLabel → UILabel below PickerView
+// ● slider            → UISlider on canvas
+// ● sliderValueLabel  → UILabel below Slider
+ 
+// Actions that must be connected (Event: Value Changed):
+// ● dateChanged  → UIDatePicker
+// ● sliderChanged → UISlider
+ 
+// PickerView delegate + dataSource:
+// Ctrl-drag from UIPickerView → View Controller (the yellow circle)
+// Set both 'dataSource' and 'delegate' in the popup
+// OR set them in viewDidLoad() via code (already done in the Swift file)

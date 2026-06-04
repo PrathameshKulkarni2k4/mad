@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+ 
+    <TextView android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Widgets Demo"
+        android:textSize="22sp" android:textStyle="bold"
+        android:textColor="#1F4E79"
+        android:layout_marginBottom="20dp" />
+ 
+    <!-- ── Spinner ─────────────────────────────────── -->
+    <TextView android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select a Planet:" android:textStyle="bold"
+        android:layout_marginBottom="6dp" />
+ 
+    <Spinner
+        android:id="@+id/spinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp" />
+ 
+    <TextView
+        android:id="@+id/tvSelected"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Selected: "
+        android:textSize="16sp"
+        android:background="#EBF5FB"
+        android:padding="10dp"
+        android:layout_marginBottom="20dp" />
+ 
+    <!-- ── Alert Button ─────────────────────────── -->
+    <Button
+        android:id="@+id/btnAlert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Show Alert Dialog"
+        android:layout_marginBottom="10dp" />
+ 
+    <!-- ── Popup Button ─────────────────────────── -->
+    <Button
+        android:id="@+id/btnPopup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Show Popup Dialog"
+        android:layout_marginBottom="10dp" />
+ 
+    <!-- ── Toast Button ─────────────────────────── -->
+    <Button
+        android:id="@+id/btnToast"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Show Toast" />
+ 
+</LinearLayout>

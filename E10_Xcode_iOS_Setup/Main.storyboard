@@ -1,0 +1,24 @@
+// You cannot write storyboard XML by hand. Follow these UI steps:
+ 
+// 1. Open Main.storyboard from left Navigator
+// 2. Click '+' → search Label → drag to center of canvas
+//    In Attribute Inspector (right panel):
+//      - Text: Welcome
+//      - Font: System Bold 24
+//      - Alignment: Center
+//      - Color: System Blue Color
+ 
+// 3. Click '+' → search Button → drag below the label
+//    In Attribute Inspector:
+//      - Title: Click Me
+//      - Background: System Blue Color
+//      - Title Color: White Color
+ 
+// 4. Add Constraints:
+//    Select Label → Align icon → check 'Horizontally in Container' → Add
+//    Select Label → Pin icon → Top: 150 → Add Constraints
+//    Select Button → Align icon → check 'Horizontally in Container' → Add
+//    Select Button → Pin icon → Top: 30 (relative to label) → Add
+ 
+// 5. Ctrl-drag Label → ViewController.swift → @IBOutlet messageLabel
+// 6. Ctrl-drag Button → ViewController.swift → @IBAction buttonTapped

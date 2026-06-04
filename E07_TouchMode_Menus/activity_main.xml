@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center">
+ 
+    <TextView android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menus Demo"
+        android:textSize="22sp" android:textStyle="bold"
+        android:textColor="#1F4E79"
+        android:layout_marginBottom="30dp" />
+ 
+    <!-- Long-press this to trigger Context Menu -->
+    <TextView
+        android:id="@+id/tvContextItem"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="👆 Long Press Me (Context Menu)"
+        android:gravity="center"
+        android:textSize="16sp"
+        android:background="#D5E8D4"
+        android:layout_marginBottom="24dp" />
+ 
+    <!-- Click this to trigger Popup Menu -->
+    <Button
+        android:id="@+id/btnPopup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Show Popup Menu" />
+ 
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Menu result appears here"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:background="#EBF5FB"
+        android:layout_marginTop="24dp" />
+ 
+</LinearLayout>
